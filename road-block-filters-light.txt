@@ -2652,4 +2652,6 @@ filmepornonline.org##.mban
 
 5filme.com###catfish-banner
 
+meteofor.ro##div[class^="placeholder"]
+
 !#include road-ubo.txt
