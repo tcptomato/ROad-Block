@@ -2615,9 +2615,10 @@ automotorsisport.ro##[href]:not([href*="automotorsisport.ro"], [href^="/"], [hre
 sportulbistritean.ro##[href]:not([href*="sportulbistritean.ro"], [href^="/"], [href*="#"]):has([src]):not([style])
 sportulbistritean.ro###sidebar > .widget_media_image.widget
 
-rds.live##.adsterra-header-desktop
-rds.live##iframe[id^="ai-ad-"]
-rds.live###ai-sb-wrap
+rd-s.live,rdslive.net##.adsterra-header-desktop
+rd-s.live,rdslive.net##iframe[id^="ai-ad-"]
+rd-s.live,rdslive.net###ai-sb-wrap
+rd-s.live,rdslive.net##.ad
 ||shufflefell.com^
 ||afders.org^
 
