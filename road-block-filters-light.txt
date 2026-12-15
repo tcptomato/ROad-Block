@@ -2656,4 +2656,6 @@ filmepornonline.org##.mban
 
 meteofor.ro##.placeholder:has([id^="div-gpt-ad"])
 
+softpedia.com###_progfloat
+
 !#include road-ubo.txt
