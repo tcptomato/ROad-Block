@@ -2658,4 +2658,8 @@ meteofor.ro##.placeholder:has([id^="div-gpt-ad"])
 
 softpedia.com###_progfloat
 
+dej24.ro##.mvp-widget-home-head
+||dej24.ro/wp-content/uploads/2022/*/banner-m*
+dej24.ro###custom_html-30
+
 !#include road-ubo.txt
