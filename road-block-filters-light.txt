@@ -2660,5 +2660,6 @@ softpedia.com###_progfloat
 
 tvrinfo.ro##.bvr-rail
 tvrinfo.ro##.bvr-item
+tvrinfo.ro##.bvr-mob
 
 !#include road-ubo.txt
