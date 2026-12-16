@@ -2658,4 +2658,7 @@ meteofor.ro##.placeholder:has([id^="div-gpt-ad"])
 
 softpedia.com###_progfloat
 
+tvrinfo.ro##.bvr-rail
+tvrinfo.ro##.bvr-item
+
 !#include road-ubo.txt
