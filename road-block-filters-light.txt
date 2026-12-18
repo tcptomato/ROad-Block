@@ -2669,4 +2669,6 @@ dejeanul.ro##.stream-item.stream-item-above-post-content
 dejeanul.ro##.stream-item.stream-item-below-post-content
 ||dejeanul.ro/*.gif$image
 
+||sp-ao.shortpixel.ai/*.infodej.ro*webp
+
 !#include road-ubo.txt
