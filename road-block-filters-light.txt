@@ -2008,6 +2008,7 @@ acasatv.protv.ro##[id]:has(script)
 lovedeco.ro###billboard
 
 publi24.ro##.article-list > [class]:has([id^="PUB"])
+publi24.ro##[style]:has([id^="div-gpt-ad"])
 
 compari.ro##.admanager-leaderboard
 compari.ro##.gam-top-push
