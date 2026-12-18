@@ -2663,4 +2663,10 @@ softpedia.com###_progfloat
 dej24.ro##.widget_custom_html:has-text(/RECL|PUB/)
 ||dej24.ro/*.gif$image
 
+dejeanul.ro##[alt="publicitate"]
+dejeanul.ro##.stream-item-above-post
+dejeanul.ro##.stream-item.stream-item-above-post-content
+dejeanul.ro##.stream-item.stream-item-below-post-content
+||dejeanul.ro/*.gif$image
+
 !#include road-ubo.txt
