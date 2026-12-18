@@ -2659,4 +2659,8 @@ meteofor.ro##.placeholder:has([id^="div-gpt-ad"])
 
 softpedia.com###_progfloat
 
+||dej24.ro/wp-content/uploads/*/banner
+dej24.ro##.widget_custom_html:has-text(/RECL|PUB/)
+||dej24.ro/*.gif$image
+
 !#include road-ubo.txt
