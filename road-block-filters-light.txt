@@ -2671,4 +2671,6 @@ dejeanul.ro##.stream-item.stream-item-below-post-content
 
 ||sp-ao.shortpixel.ai/*.infodej.ro*webp
 
+infodosar.ro##section.mo-section--ad
+
 !#include road-ubo.txt
