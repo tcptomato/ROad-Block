@@ -1796,6 +1796,7 @@ stirivaslui.ro##.lazyloaded.size-full:not([src*="Aqua"])
 ||stirivaslui.ro/*reclama$image
 
 newsbucovina.ro###text-10
+newsbucovina.ro##.ad-band
 
 ||stirisuceava.ro/*reclama$image
 
