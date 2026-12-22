@@ -1941,6 +1941,7 @@ punctul.ro##.content-widget-before
 golazo.ro##.branding
 golazo.ro##.banner-top-branding
 golazo.ro##.interscroller-mobile:has(.m-ads)
+golazo.ro##.banner-wrapper
 
 timesnewroman.ro##.available-jobs-container
 ||widget.apsis.ai^$subdocument,domain=timesnewroman.ro
