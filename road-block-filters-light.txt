@@ -2678,4 +2678,7 @@ infodosar.ro##section.mo-section--ad
 
 suceavalive.ro##[data-title^="Banner"]
 
+||sighet-online.ro/*.gif$image
+sighet-online.ro##[src^="/images/banners/"]
+
 !#include road-ubo.txt
