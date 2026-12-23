@@ -2676,4 +2676,6 @@ dejeanul.ro##.stream-item.stream-item-below-post-content
 
 infodosar.ro##section.mo-section--ad
 
+suceavalive.ro##[data-title^="Banner"]
+
 !#include road-ubo.txt
