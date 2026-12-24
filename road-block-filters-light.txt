@@ -2702,4 +2702,6 @@ informatiadetransilvania.ro##[href]:not([href*="informatiadetransilvania.ro"], [
 
 transilvaniatv.ro##[href]:not([href*="transilvaniatv.ro"], [href*="paypal.com"], [href^="/"], [href*="#"]):has([src])
 
+opiniatransilvana.ro##.widget:has(.widgettitle:has-text(Publicitate))
+
 !#include road-ubo.txt
