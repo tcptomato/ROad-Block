@@ -2683,4 +2683,6 @@ sighet-online.ro##[src^="/images/banners/"]
 
 foaiatransilvana.ro##[href]:not([href*="foaiatransilvana.ro"], [href^="/"], [href*="#"]):has([src])
 
+transilvaniaon.ro##[href*="banner"]
+
 !#include road-ubo.txt
