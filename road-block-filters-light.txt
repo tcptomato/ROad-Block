@@ -2698,4 +2698,6 @@ transilvaniabusiness.ro##.tb-ghr
 transilvaniabusiness.ro##.tbg-ad
 transilvaniabusiness.ro##.tb-taz
 
+informatiadetransilvania.ro##[href]:not([href*="informatiadetransilvania.ro"], [href^="/"], [href*="#"]):has([src])
+
 !#include road-ubo.txt
