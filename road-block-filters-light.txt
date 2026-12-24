@@ -2682,7 +2682,7 @@ suceavalive.ro##[data-title^="Banner"]
 sighet-online.ro##[src^="/images/banners/"]
 
 transilvaniabusiness.ro##.tb-ghr
-transilvaniabusiness.ro##div.tbg-ad
+transilvaniabusiness.ro##.tbg-ad
 transilvaniabusiness.ro##.tb-taz
 
 !#include road-ubo.txt
