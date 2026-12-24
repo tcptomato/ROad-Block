@@ -2681,4 +2681,6 @@ suceavalive.ro##[data-title^="Banner"]
 ||sighet-online.ro/*.gif$image
 sighet-online.ro##[src^="/images/banners/"]
 
+foaiatransilvana.ro##[href]:not([href*="foaiatransilvana.ro"], [href^="/"], [href*="#"]):has([src])
+
 !#include road-ubo.txt
