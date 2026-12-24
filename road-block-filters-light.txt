@@ -2691,4 +2691,7 @@ stiriletransilvaniei.eu##.pr-top.pr
 stiriletransilvaniei.eu##.pr-article.pr
 stiriletransilvaniei.eu##.pr-rot
 
+gazetadetransilvania.ro##.td-header-ad-wrap
+gazetadetransilvania.ro##[href]:not([href*="gazetadetransilvania.ro"], [href^="/"], [href*="#"]):has([src])
+
 !#include road-ubo.txt
