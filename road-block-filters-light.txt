@@ -2685,4 +2685,6 @@ foaiatransilvana.ro##[href]:not([href*="foaiatransilvana.ro"], [href^="/"], [hre
 
 transilvaniaon.ro##[href*="banner"]
 
+transilvania365.ro##.pn-ad
+
 !#include road-ubo.txt
