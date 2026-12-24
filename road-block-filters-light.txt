@@ -2681,4 +2681,8 @@ suceavalive.ro##[data-title^="Banner"]
 ||sighet-online.ro/*.gif$image
 sighet-online.ro##[src^="/images/banners/"]
 
+stiriletransilvaniei.eu##.pr-top.pr
+stiriletransilvaniei.eu##.pr-article.pr
+stiriletransilvaniei.eu##.pr-rot
+
 !#include road-ubo.txt
