@@ -2687,4 +2687,8 @@ transilvaniaon.ro##[href*="banner"]
 
 transilvania365.ro##.pn-ad
 
+stiriletransilvaniei.eu##.pr-top.pr
+stiriletransilvaniei.eu##.pr-article.pr
+stiriletransilvaniei.eu##.pr-rot
+
 !#include road-ubo.txt
