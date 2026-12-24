@@ -2700,4 +2700,6 @@ transilvaniabusiness.ro##.tb-taz
 
 informatiadetransilvania.ro##[href]:not([href*="informatiadetransilvania.ro"], [href^="/"], [href*="#"]):has([src])
 
+transilvaniatv.ro##[href]:not([href*="transilvaniatv.ro"], [href*="paypal.com"], [href^="/"], [href*="#"]):has([src])
+
 !#include road-ubo.txt
