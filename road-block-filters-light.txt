@@ -2000,12 +2000,6 @@ catalog-az.ro##.long-ad
 
 kimbino.ro##.ad
 
-observatornews.ro##.outstream-text:has(.banner)
-observatornews.ro##.vertical-add-container
-observatornews.ro##.new-ad
-observatornews.ro##.ad-special
-observatornews.ro##.first-ad-desktop
-
 acasatv.protv.ro##[id]:has(script)
 
 lovedeco.ro###billboard
@@ -2282,8 +2276,16 @@ realitatea.net##.relative.flex.items-center.justify-center:has([id^="div-gpt-ad"
 
 ! as.ro a1.ro observatornews.ro etc
 *fifa-banner$script,1p
+observatornews.ro##.outstream-text:has(.banner)
+observatornews.ro##.vertical-add-container
+observatornews.ro##.new-ad
+observatornews.ro##.ad-special
+observatornews.ro##.first-ad-desktop
+observatornews.ro##.aside-fixed-ads
 as.ro,chefi.ro##.reclama-text
 a1.ro##.outstream-text:has-text(recl)
+as.ro##.article-bottom-ad
+as.ro##.final-page-ad
 
 orangesport.ro##[href="https://www.veolia.ro/"]
 orangesport.ro##[href^="https://mrbit.ro/"]
