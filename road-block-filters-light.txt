@@ -2707,4 +2707,18 @@ transilvaniatv.ro##[href]:not([href*="transilvaniatv.ro"], [href*="paypal.com"],
 
 opiniatransilvana.ro##.widget:has(.widgettitle:has-text(Publicitate))
 
+iamsport.ro##.--ads.banner
+
+starpopular.ro##.widget_guczqykxw
+starpopular.ro##.guczqykxw-caption-below
+
+www.tele8tv.ro##.banner-promotions-wrapper
+
+lumeamuzicii.ro##.widget-area
+
+www.gustos.ro##.ads
+www.gustos.ro##.culinare-body-articol__ad
+
+adihadean.ro##.ah-mid-ad
+
 !#include road-ubo.txt
