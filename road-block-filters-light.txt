@@ -2727,4 +2727,7 @@ gustos.ro##.culinare-body-articol__ad
 
 adihadean.ro##.ah-mid-ad
 
+||argestv.ro/wp-content/uploads/202*/walti-promo*.png$image
+||ziartopdearges.com/wp-content/uploads/2026/10/walti-promo*.png$image
+
 !#include road-ubo.txt
