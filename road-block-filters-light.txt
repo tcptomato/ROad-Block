@@ -2712,12 +2712,12 @@ iamsport.ro##.--ads.banner
 starpopular.ro##.widget_guczqykxw
 starpopular.ro##.guczqykxw-caption-below
 
-www.tele8tv.ro##.banner-promotions-wrapper
+tele8tv.ro##.banner-promotions-wrapper
 
-lumeamuzicii.ro##.widget-area
+lumeamuzicii.ro##.widget_custom_html:has-text(PUBLICITATE)
 
-www.gustos.ro##.ads
-www.gustos.ro##.culinare-body-articol__ad
+gustos.ro##.ads
+gustos.ro##.culinare-body-articol__ad
 
 adihadean.ro##.ah-mid-ad
 
