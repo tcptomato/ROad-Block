@@ -2027,6 +2027,7 @@ expressdebanat.ro##[href="https://www.banatica.ro/ro/home-ro/"]
 expressdebanat.ro##[href="https://www.hotel-versay.ro/"]
 expressdebanat.ro##[href="https://www.facebook.com/www.racingteamresita.ro"]
 expressdebanat.ro##[href^="https://www.brantner.com/"]
+expressdebanat.ro##.custom-html-widget:not([href*="expressdebanat.ro"], [href^="/"], [href*="#"]):has([src])
 
 tion.ro##.et-last-child.et_pb_column_2
 
