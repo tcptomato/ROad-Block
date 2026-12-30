@@ -2319,6 +2319,7 @@ transilvaniaon.ro,stirilemoldovei.ro,stirilebanatului.ro##[href="https://www.twe
 transilvaniaon.ro,stirilemoldovei.ro,stirilebanatului.ro##[href="https://tradesilvania.com/"]
 transilvaniaon.ro,stirilemoldovei.ro,stirilebanatului.ro##[href="https://www.completdental.ro/"]
 transilvaniaon.ro##.wp-block-paragraph:has-text(Publicitate)
+stirilebanatului.ro##[href*="banner"]
 
 banatulmeu.ro##[href]:not([href*="banatulmeu.ro"], [href*="youtube.com"], [href^="/"]):has([src])
 banatulmeu.ro##[href*="utm_campaign"]
