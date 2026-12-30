@@ -1647,6 +1647,7 @@ gazetadeagricultura.info##.banneritem
 timisplus.ro##.td-a-rec
 timisplus.ro##.td-fix-index
 timisplus.ro###tmplus-home-ad
+timisplus.ro##.cmRight
 
 presagalati.ro###text-6
 presagalati.ro##[href="http://exploremag.ro"]
