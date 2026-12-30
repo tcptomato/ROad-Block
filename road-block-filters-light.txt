@@ -2591,6 +2591,7 @@ stirilafixdb.ro##[href]:not([href*="stirilafixdb.ro"], [href^="/"], [href*="#"])
 incomod-media.ro##[href]:not([href*="incomod-media.ro"], [href*="incomod-media.blogspot.ro"], [href^="/"], [href*="#"]):has([src])
 incomod-media.ro##.mvp-widget-home-title:has-text(PUB)
 incomod-media.ro##.widget_text:has-text(Publicitate)
+||incomod-media.ro/*banner$image
 
 radio.com.ro##.card-header:has-text(Pub)
 
