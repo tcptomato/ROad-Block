@@ -1645,6 +1645,8 @@ zhd.ro##.td-a-rec-id-custom-spot
 gazetadeagricultura.info##.banneritem
 
 timisplus.ro##.td-a-rec
+timisplus.ro##.td-fix-index
+timisplus.ro###tmplus-home-ad
 
 presagalati.ro###text-6
 presagalati.ro##[href="http://exploremag.ro"]
